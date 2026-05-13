@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-06T15:57:15 IST" name="DemoWebShopSuite" finished-at="2026-05-06T15:57:57 IST" duration-ms="41902">
+    <groups>
+    </groups>
+    <test started-at="2026-05-06T15:57:15 IST" name="EndToEndTest" finished-at="2026-05-06T15:57:57 IST" duration-ms="41902">
+      <class name="testcases.EndToEndOrderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.EndToEndOrderTest@815b41f]" started-at="2026-05-06T15:57:16 IST" name="setup" finished-at="2026-05-06T15:57:25 IST" duration-ms="8905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="placeOrder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testcases.EndToEndOrderTest@815b41f]" started-at="2026-05-06T15:57:25 IST" name="placeOrder" data-provider="orderData" finished-at="2026-05-06T15:57:53 IST" duration-ms="27855" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rudraksh.purushottam-guntuka@capgemini.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[rudraksh123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[computer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.EndToEndOrderTest@815b41f]" started-at="2026-05-06T15:57:53 IST" name="tearDown" finished-at="2026-05-06T15:57:57 IST" duration-ms="4284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.EndToEndOrderTest -->
+    </test> <!-- EndToEndTest -->
+  </suite> <!-- DemoWebShopSuite -->
+</testng-results>

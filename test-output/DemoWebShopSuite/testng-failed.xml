@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [DemoWebShopSuite]">
+  <listeners>
+    <listener class-name="utils.TestListener"/>
+  </listeners>
+  <test thread-count="2" parallel="methods" name="EndToEndTest(failed)">
+    <classes>
+      <class name="testcases.EndToEndOrderTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="placeOrder" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- testcases.EndToEndOrderTest -->
+    </classes>
+  </test> <!-- EndToEndTest(failed) -->
+</suite> <!-- Failed suite [DemoWebShopSuite] -->

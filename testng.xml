@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DemoWebShopSuite" parallel="methods" thread-count="2">
+
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+
+    <test name="EndToEndTest">
+        <classes>
+            <class name="testcases.EndToEndOrderTest"/>
+        </classes>
+    </test>
+
+</suite>
